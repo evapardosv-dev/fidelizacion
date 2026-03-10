@@ -1,0 +1,414 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Educativa: Posventa y Fidelización</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        .fade-in {
+            animation: fadeIn 0.4s ease-in-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .hidden-screen {
+            display: none !important;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased min-h-screen flex flex-col">
+
+    <!-- Header -->
+    <header class="bg-blue-800 text-white shadow-md">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <div>
+                <h1 class="font-bold text-xl md:text-2xl">Comunicación y Atención al Cliente</h1>
+                <p class="text-blue-200 text-sm">1º Administración y Finanzas</p>
+            </div>
+            <div class="hidden md:flex items-center space-x-2">
+                <svg class="w-6 h-6 text-blue-200" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"></path></svg>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-grow container mx-auto px-4 py-8 flex flex-col items-center justify-center">
+
+        <!-- SCREEN 1: Inicio -->
+        <section id="screen-home" class="w-full max-w-3xl bg-white rounded-2xl shadow-xl overflow-hidden fade-in">
+            <div class="bg-blue-50 p-8 text-center border-b border-blue-100">
+                <div class="inline-block p-4 bg-blue-100 rounded-full mb-4">
+                    <svg class="w-12 h-12 text-blue-600" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                </div>
+                <h2 class="text-3xl font-bold text-blue-900 mb-2">Servicios Posventa y Fidelización</h2>
+                <p class="text-blue-700 max-w-xl mx-auto">Aprende estrategias clave para retener clientes, gestionar servicios tras la venta y construir relaciones duraderas que aporten valor a la empresa.</p>
+            </div>
+            <div class="p-8 text-center">
+                <p class="text-slate-600 mb-8 text-lg">Esta unidad consta de una breve revisión teórica, un ejercicio práctico interactivo y un cuestionario de evaluación final.</p>
+                <button onclick="navigate('screen-theory')" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-8 rounded-full shadow-lg transform transition hover:-translate-y-1 text-lg">
+                    Comenzar Módulo
+                </button>
+            </div>
+        </section>
+
+        <!-- SCREEN 2: Repaso Teórico -->
+        <section id="screen-theory" class="w-full max-w-4xl bg-white rounded-2xl shadow-xl overflow-hidden hidden-screen fade-in">
+            <div class="p-6 md:p-10">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="text-2xl md:text-3xl font-bold text-blue-900">1. Repaso Teórico</h2>
+                    <span class="bg-blue-100 text-blue-800 text-sm font-semibold px-3 py-1 rounded-full">Lectura</span>
+                </div>
+
+                <div class="grid md:grid-cols-2 gap-8">
+                    <!-- Tarjeta Posventa -->
+                    <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <svg class="w-8 h-8 text-indigo-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                            <h3 class="text-xl font-bold text-slate-800">Servicio Posventa</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Todas las acciones que se realizan <strong>después de la venta</strong> para asegurar la satisfacción del cliente y el correcto funcionamiento del producto/servicio.</p>
+                        <ul class="space-y-2 text-sm text-slate-700">
+                            <li class="flex items-start"><svg class="w-4 h-4 text-green-500 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> <strong>Garantías y reparaciones:</strong> Soporte técnico y averías.</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-green-500 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> <strong>Mantenimiento:</strong> Revisiones periódicas.</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-green-500 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> <strong>Gestión de quejas:</strong> Resolución ágil de incidencias.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Tarjeta Fidelización -->
+                    <div class="bg-blue-50 p-6 rounded-xl border border-blue-200 shadow-sm">
+                        <div class="flex items-center mb-4">
+                            <svg class="w-8 h-8 text-blue-500 mr-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"></path></svg>
+                            <h3 class="text-xl font-bold text-slate-800">Fidelización del Cliente</h3>
+                        </div>
+                        <p class="text-slate-600 mb-4">Estrategias para lograr que los clientes actuales <strong>sigan comprando</strong> y se conviertan en prescriptores (recomendadores) de la marca.</p>
+                        <ul class="space-y-2 text-sm text-slate-700">
+                            <li class="flex items-start"><svg class="w-4 h-4 text-green-500 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> <strong>Software CRM:</strong> Gestión centralizada de relaciones.</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-green-500 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> <strong>Programas de puntos:</strong> Recompensas por compras.</li>
+                            <li class="flex items-start"><svg class="w-4 h-4 text-green-500 mr-2 mt-1" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> <strong>Personalización:</strong> Ofertas exclusivas basadas en gustos.</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="mt-8 bg-yellow-50 border-l-4 border-yellow-400 p-4 rounded text-slate-700 text-sm">
+                    <strong>Recuerda:</strong> Conseguir un cliente nuevo cuesta entre 5 y 7 veces más que retener a uno existente. Por eso, la posventa y la fidelización son inversiones vitales, no gastos.
+                </div>
+
+                <div class="mt-10 flex justify-end">
+                    <button onclick="navigate('screen-interactive')" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg shadow transition flex items-center">
+                        Continuar a la Práctica
+                        <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCREEN 3: Práctica Interactiva -->
+        <section id="screen-interactive" class="w-full max-w-3xl bg-white rounded-2xl shadow-xl overflow-hidden hidden-screen fade-in">
+            <div class="p-6 md:p-10 text-center">
+                <div class="flex items-center justify-between mb-6">
+                    <h2 class="text-2xl font-bold text-blue-900">2. Clasifica la Acción</h2>
+                    <span class="bg-purple-100 text-purple-800 text-sm font-semibold px-3 py-1 rounded-full">Interactivo</span>
+                </div>
+                
+                <p class="text-slate-600 mb-8">Lee la siguiente acción que realiza una empresa y decide si pertenece principalmente al <strong>Servicio Posventa</strong> (operativo/soporte) o a una estrategia de <strong>Fidelización</strong> (retención a largo plazo).</p>
+
+                <div class="bg-slate-100 p-8 rounded-xl mb-8 border-2 border-slate-200">
+                    <h3 id="interactive-text" class="text-xl md:text-2xl font-semibold text-slate-800 mb-6 min-h-[4rem] flex items-center justify-center">
+                        Cargando situación...
+                    </h3>
+                    
+                    <div class="flex flex-col sm:flex-row justify-center gap-4">
+                        <button onclick="checkClassification('posventa')" class="flex-1 bg-indigo-50 hover:bg-indigo-100 border-2 border-indigo-200 text-indigo-700 font-bold py-3 px-6 rounded-xl transition">
+                            Servicio Posventa
+                        </button>
+                        <button onclick="checkClassification('fidelizacion')" class="flex-1 bg-blue-50 hover:bg-blue-100 border-2 border-blue-200 text-blue-700 font-bold py-3 px-6 rounded-xl transition">
+                            Fidelización
+                        </button>
+                    </div>
+                </div>
+
+                <div id="interactive-feedback" class="h-12 mb-6 text-lg font-bold rounded flex items-center justify-center hidden">
+                    <!-- Feedback will appear here -->
+                </div>
+
+                <div class="flex justify-between items-center">
+                    <span id="interactive-progress" class="text-slate-500 font-semibold">1 / 5</span>
+                    <button id="btn-next-interactive" onclick="nextInteractive()" class="bg-slate-300 text-slate-500 cursor-not-allowed font-bold py-2 px-6 rounded-lg transition" disabled>
+                        Siguiente
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCREEN 4: Quiz -->
+        <section id="screen-quiz" class="w-full max-w-3xl bg-white rounded-2xl shadow-xl overflow-hidden hidden-screen fade-in">
+            <div class="p-6 md:p-10">
+                <div class="flex items-center justify-between mb-8">
+                    <h2 class="text-2xl font-bold text-blue-900">3. Evaluación Final</h2>
+                    <span class="bg-red-100 text-red-800 text-sm font-semibold px-3 py-1 rounded-full">Test</span>
+                </div>
+
+                <div id="quiz-container">
+                    <div class="mb-6">
+                        <h3 id="quiz-question" class="text-xl font-semibold text-slate-800 mb-4">Pregunta</h3>
+                        <div id="quiz-options" class="space-y-3">
+                            <!-- Opciones generadas por JS -->
+                        </div>
+                    </div>
+                    
+                    <div class="flex justify-between items-center border-t border-slate-200 pt-6 mt-6">
+                        <span id="quiz-progress" class="text-slate-500 font-semibold">Pregunta 1 de 4</span>
+                        <button id="btn-next-quiz" onclick="nextQuiz()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 px-6 rounded-lg transition hidden">
+                            Siguiente Pregunta
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SCREEN 5: Resultados -->
+        <section id="screen-results" class="w-full max-w-3xl bg-white rounded-2xl shadow-xl overflow-hidden hidden-screen fade-in">
+            <div class="p-8 md:p-12 text-center">
+                <div id="result-icon" class="inline-block p-4 rounded-full mb-6">
+                    <!-- Icono inyectado por JS -->
+                </div>
+                <h2 id="result-title" class="text-3xl font-bold text-slate-800 mb-2">¡Módulo Completado!</h2>
+                <p id="result-score" class="text-2xl font-bold text-blue-600 mb-6">Puntuación: 0 / 0</p>
+                <p id="result-message" class="text-slate-600 mb-8 text-lg">Mensaje de feedback</p>
+                
+                <div class="flex justify-center gap-4">
+                    <button onclick="restartApp()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-bold py-3 px-6 rounded-lg transition">
+                        Volver al Inicio
+                    </button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-slate-800 text-slate-400 text-center py-6">
+        <p class="text-sm">App Educativa - Módulo Profesional: Comunicación y Atención al Cliente</p>
+    </footer>
+
+    <!-- LOGIC (JavaScript) -->
+    <script>
+        // --- Navegación General ---
+        function navigate(targetScreenId) {
+            document.querySelectorAll('section').forEach(screen => {
+                screen.classList.add('hidden-screen');
+            });
+            document.getElementById(targetScreenId).classList.remove('hidden-screen');
+        }
+
+        // --- Datos Práctica Interactiva ---
+        const interactiveData = [
+            { text: "Un técnico repara una fotocopiadora defectuosa en la oficina del cliente.", type: "posventa" },
+            { text: "Se envía un email al cliente ofreciendo un 20% de descuento en su cumpleaños.", type: "fidelizacion" },
+            { text: "Implementación de un sistema CRM para recordar las preferencias de compra de los clientes.", type: "fidelizacion" },
+            { text: "Línea telefónica gratuita 900 para resolver dudas sobre la instalación de un software.", type: "posventa" },
+            { text: "Programa 'Cliente VIP' que ofrece acceso anticipado a nuevas colecciones.", type: "fidelizacion" }
+        ];
+        let currentInteractiveIndex = 0;
+        let interactiveAnswered = false;
+
+        function loadInteractive() {
+            interactiveAnswered = false;
+            document.getElementById('interactive-text').innerText = interactiveData[currentInteractiveIndex].text;
+            document.getElementById('interactive-progress').innerText = `${currentInteractiveIndex + 1} / ${interactiveData.length}`;
+            
+            const feedbackEl = document.getElementById('interactive-feedback');
+            feedbackEl.classList.add('hidden');
+            feedbackEl.className = 'h-12 mb-6 text-lg font-bold rounded flex items-center justify-center hidden';
+            
+            const btnNext = document.getElementById('btn-next-interactive');
+            btnNext.disabled = true;
+            btnNext.classList.replace('bg-blue-600', 'bg-slate-300');
+            btnNext.classList.replace('text-white', 'text-slate-500');
+            btnNext.classList.replace('hover:bg-blue-700', 'cursor-not-allowed');
+            
+            if (currentInteractiveIndex === interactiveData.length - 1) {
+                btnNext.innerText = "Ir al Test Final";
+            } else {
+                btnNext.innerText = "Siguiente";
+            }
+        }
+
+        function checkClassification(selectedType) {
+            if (interactiveAnswered) return; // Prevent multiple clicks
+            interactiveAnswered = true;
+            
+            const correctType = interactiveData[currentInteractiveIndex].type;
+            const feedbackEl = document.getElementById('interactive-feedback');
+            feedbackEl.classList.remove('hidden');
+            
+            if (selectedType === correctType) {
+                feedbackEl.classList.add('bg-green-100', 'text-green-800', 'border', 'border-green-300');
+                feedbackEl.innerHTML = '<svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> ¡Correcto!';
+            } else {
+                feedbackEl.classList.add('bg-red-100', 'text-red-800', 'border', 'border-red-300');
+                const typeName = correctType === 'posventa' ? 'Servicio Posventa' : 'Fidelización';
+                feedbackEl.innerHTML = `<svg class="w-6 h-6 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg> Incorrecto. Era una acción de ${typeName}.`;
+            }
+
+            // Enable next button
+            const btnNext = document.getElementById('btn-next-interactive');
+            btnNext.disabled = false;
+            btnNext.classList.replace('bg-slate-300', 'bg-blue-600');
+            btnNext.classList.replace('text-slate-500', 'text-white');
+            btnNext.classList.replace('cursor-not-allowed', 'hover:bg-blue-700');
+        }
+
+        function nextInteractive() {
+            currentInteractiveIndex++;
+            if (currentInteractiveIndex < interactiveData.length) {
+                loadInteractive();
+            } else {
+                navigate('screen-quiz');
+                loadQuiz();
+            }
+        }
+
+        // --- Datos y Lógica del Quiz ---
+        const quizData = [
+            {
+                question: "¿Cuál es el objetivo principal de un programa de fidelización?",
+                options: [
+                    "Aumentar el precio de los productos anualmente.",
+                    "Que el cliente vuelva a comprar y recomiende la marca.",
+                    "Reducir los costes de fabricación de la empresa."
+                ],
+                correct: 1
+            },
+            {
+                question: "¿Qué herramienta informática es fundamental para gestionar la fidelización (Customer Relationship Management)?",
+                options: [
+                    "El paquete Microsoft Office básico.",
+                    "Un sistema operativo de red.",
+                    "Un software CRM."
+                ],
+                correct: 2
+            },
+            {
+                question: "El servicio de mantenimiento de maquinaria industrial vendida a un cliente es un ejemplo de...",
+                options: [
+                    "Servicio Posventa.",
+                    "Marketing de Captación.",
+                    "Estrategia de Precios."
+                ],
+                correct: 0
+            },
+            {
+                question: "¿Por qué es importante invertir en posventa y atención al cliente?",
+                options: [
+                    "Porque es un requisito legal en todas las ventas B2B, sin excepciones.",
+                    "Porque retener a un cliente existente es mucho más barato que captar uno nuevo.",
+                    "Porque permite despedir al equipo de ventas y ahorrar salarios."
+                ],
+                correct: 1
+            }
+        ];
+
+        let currentQuizIndex = 0;
+        let score = 0;
+        let quizAnswered = false;
+
+        function loadQuiz() {
+            quizAnswered = false;
+            const qData = quizData[currentQuizIndex];
+            document.getElementById('quiz-question').innerText = `${currentQuizIndex + 1}. ${qData.question}`;
+            document.getElementById('quiz-progress').innerText = `Pregunta ${currentQuizIndex + 1} de ${quizData.length}`;
+            
+            const optionsContainer = document.getElementById('quiz-options');
+            optionsContainer.innerHTML = ''; // Clear previous options
+            
+            qData.options.forEach((opt, index) => {
+                const btn = document.createElement('button');
+                btn.className = 'w-full text-left p-4 rounded-lg border-2 border-slate-200 hover:border-blue-400 hover:bg-blue-50 transition duration-200 text-slate-700 font-medium option-btn';
+                btn.innerText = opt;
+                btn.onclick = () => selectQuizAnswer(index, btn);
+                optionsContainer.appendChild(btn);
+            });
+
+            document.getElementById('btn-next-quiz').classList.add('hidden');
+        }
+
+        function selectQuizAnswer(selectedIndex, btnElement) {
+            if (quizAnswered) return;
+            quizAnswered = true;
+            
+            const correctIndex = quizData[currentQuizIndex].correct;
+            const allOptions = document.querySelectorAll('.option-btn');
+            
+            allOptions.forEach((btn, idx) => {
+                btn.classList.remove('hover:border-blue-400', 'hover:bg-blue-50');
+                if (idx === correctIndex) {
+                    btn.classList.add('border-green-500', 'bg-green-50', 'text-green-800');
+                } else if (idx === selectedIndex && selectedIndex !== correctIndex) {
+                    btn.classList.add('border-red-500', 'bg-red-50', 'text-red-800');
+                } else {
+                    btn.classList.add('opacity-50');
+                }
+            });
+
+            if (selectedIndex === correctIndex) {
+                score++;
+            }
+
+            const btnNext = document.getElementById('btn-next-quiz');
+            btnNext.classList.remove('hidden');
+            if (currentQuizIndex === quizData.length - 1) {
+                btnNext.innerText = "Ver Resultados";
+            }
+        }
+
+        function nextQuiz() {
+            currentQuizIndex++;
+            if (currentQuizIndex < quizData.length) {
+                loadQuiz();
+            } else {
+                showResults();
+            }
+        }
+
+        function showResults() {
+            navigate('screen-results');
+            document.getElementById('result-score').innerText = `Puntuación: ${score} / ${quizData.length}`;
+            
+            const percentage = (score / quizData.length) * 100;
+            const iconContainer = document.getElementById('result-icon');
+            const messageEl = document.getElementById('result-message');
+            
+            if (percentage === 100) {
+                iconContainer.className = 'inline-block p-4 rounded-full mb-6 bg-green-100 text-green-600';
+                iconContainer.innerHTML = '<svg class="w-16 h-16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path></svg>';
+                messageEl.innerText = "¡Excelente trabajo! Dominas los conceptos de posventa y fidelización.";
+            } else if (percentage >= 50) {
+                iconContainer.className = 'inline-block p-4 rounded-full mb-6 bg-yellow-100 text-yellow-600';
+                iconContainer.innerHTML = '<svg class="w-16 h-16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>';
+                messageEl.innerText = "Buen intento. Has comprendido las bases, pero sería bueno repasar la teoría.";
+            } else {
+                iconContainer.className = 'inline-block p-4 rounded-full mb-6 bg-red-100 text-red-600';
+                iconContainer.innerHTML = '<svg class="w-16 h-16" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>';
+                messageEl.innerText = "Parece que necesitas volver a repasar la sección teórica. ¡No te rindas!";
+            }
+        }
+
+        function restartApp() {
+            currentInteractiveIndex = 0;
+            currentQuizIndex = 0;
+            score = 0;
+            loadInteractive();
+            navigate('screen-home');
+        }
+
+        // Init
+        document.addEventListener('DOMContentLoaded', () => {
+            loadInteractive();
+        });
+
+    </script>
+</body>
+</html>
